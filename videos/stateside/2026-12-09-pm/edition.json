@@ -1,0 +1,103 @@
+{
+ "date_label": "Wednesday, Dec. 9, 2026",
+ "segments": [
+  {
+   "kind": "title",
+   "meta": "Black business across America \u00b7 Wednesday, Dec. 9, 2026",
+   "parts": [
+    "This is Stateside, Black business across America, for Wednesday, December ninth. Today, the country's largest Black-owned bank is officially open for business, a Black-owned network in Los Angeles is changing hands, and an H.B.C.U. graduate is raising money to help young athletes get noticed."
+   ]
+  },
+  {
+   "kind": "story",
+   "parts": [
+    "We start in the Carolinas. Optus Financial, based in Columbia, South Carolina, has closed its merger with Durham's M and F Bancorp. Together they hold about one point two billion dollars in assets across ten locations, and the banks call it the largest African American-owned financial institution in the country.",
+    "M and F's chief executive, James Sills, now runs the combined company, and Paul Mitchell stays on as chairman. M and F's branches keep their name, as a division of Optus Bank.",
+    "If you bank with either one, nothing changes for now. The two systems come together in twenty twenty-seven, and deposits at each bank stay separately insured by the F.D.I.C. through May of next year."
+   ],
+   "cards": [
+    {
+     "city": "DURHAM, N.C. \u00b7 COLUMBIA, S.C.",
+     "head": "Optus and M&F close their merger",
+     "meta": "About $1.2 billion in combined assets \u00b7 10 locations in the Carolinas",
+     "src": "Source: Optus Financial Corp. release, Dec. 2, 2026"
+    },
+    {
+     "city": "WHO LEADS IT",
+     "head": "M&F's Sills becomes CEO; Mitchell stays chairman",
+     "meta": "M&F branches now operate as \"M&F Bank, a division of Optus Bank\"",
+     "src": "Source: Optus Financial Corp. release, Dec. 2, 2026"
+    },
+    {
+     "city": "WHAT CHANGES FOR CUSTOMERS",
+     "head": "No immediate changes; systems merge in 2027",
+     "meta": "Deposits stay separately FDIC-insured through May 2027",
+     "src": "Source: Optus Financial Corp. release, Dec. 2, 2026"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "parts": [
+    "Out west, South African media group Primedia has agreed to buy The Africa Channel, one of the longest-running independent Black-owned media companies in the U.S. The price wasn't disclosed.",
+    "For Primedia, it's a first: its own TV network and streaming platform in America. That's a flagship channel carried across the U.S., Canada and the Caribbean, a free, ad-supported channel, and the Demand Africa app.",
+    "Primedia is setting up a new U.S. unit in Los Angeles. Narendra Reddy will run The Africa Channel, and owner Paula Williams Madison stays on as chair of its advisory board."
+   ],
+   "cards": [
+    {
+     "city": "LOS ANGELES, CALIF.",
+     "head": "Primedia agrees to buy The Africa Channel",
+     "meta": "Price and terms not disclosed",
+     "src": "Source: Bizcommunity, Nov. 2026"
+    },
+    {
+     "city": "WHAT PRIMEDIA GETS",
+     "head": "A cable network, a free streaming channel and the Demand Africa app",
+     "meta": "Carried in the U.S., Canada and the Caribbean",
+     "src": "Source: Bizcommunity, Nov. 2026"
+    },
+    {
+     "city": "WHAT'S NEXT",
+     "head": "Primedia sets up a U.S. unit in Los Angeles",
+     "meta": "Narendra Reddy leads TAC \u00b7 Paula Williams Madison chairs its advisory board",
+     "src": "Source: Bizcommunity, Nov. 2026"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "parts": [
+    "And finally, a startup worth watching. Scoutz has raised six hundred thousand dollars in pre-seed money, led by Delaware Seed.",
+    "Its founder, Antonio DePina, is a Lincoln University graduate who played pro basketball in Spain and Portugal.",
+    "Scoutz pairs A.I. matching with real scouts to get high school athletes in front of college programs. It says it works with about fifteen thousand athletes, and four hundred have gone on to play in college or as pros, in fifteen countries. Next up: volleyball, soccer and football."
+   ],
+   "cards": [
+    {
+     "city": "SPORTS TECHNOLOGY",
+     "head": "HBCU founder's Scoutz raises $600,000",
+     "meta": "Pre-seed round led by Delaware Seed, with Sputnik ATX and Halogen Ventures",
+     "src": "Sources: Black Enterprise; The SaaS News, Nov. 2026"
+    },
+    {
+     "city": "THE FOUNDER",
+     "head": "Antonio DePina, Lincoln University graduate and former pro",
+     "meta": "Played professional basketball in Spain and Portugal",
+     "src": "Source: Black Enterprise, Nov. 2026"
+    },
+    {
+     "city": "THE PLATFORM",
+     "head": "About 15,000 athletes; 400 placed in 15 countries",
+     "meta": "AI matching plus human scouts \u00b7 expanding beyond basketball",
+     "src": "Source: Black Enterprise, Nov. 2026"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "meta": "Black business across America",
+   "parts": [
+    "That's Stateside, from The Black Executive Journal. We'll be back with the next edition."
+   ]
+  }
+ ]
+}
