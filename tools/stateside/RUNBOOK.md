@@ -14,8 +14,12 @@ bej-boardroom-feed). Two editions a day, 6 AM and 6 PM Arizona time. The server 
    `search_journalism` for U.S. Black business, and `get_leadership_changes`. A story qualifies only if it is about
    business (deals, funding, banks, companies, jobs, policy that affects Black business) in the U.S., Canada or
    Mexico. Fetch each story's linked sources and use only facts they state. Never invent or estimate.
-3. Decide: if nothing is new or updated since the last edition, do NOT publish. The last edition keeps airing.
-   Otherwise build 3 or 4 stories (new ones first; an earlier story may return only with a real update).
+3. Decide: EVERY run publishes a new edition dated today. An edition dated an earlier day must never stay on air
+   (the title card shows the date). Lead with stories that are new or updated since the last edition. If there are
+   fewer than 3, fill with the most recent earlier stories from the last 14 days, re-checked against their sources
+   today and worded as still-current context (no "today" or "just announced" for older news). Re-voice everything
+   with today's date. Only if fewer than 2 qualifying stories exist in the last 14 days: do not publish and send a
+   PushNotification saying Stateside had too little U.S. news to publish.
 4. Write `edition.json` (format: `tools/stateside/example-edition.json`):
    - one `title` segment to open ("This is Stateside, Black business across America, for <weekday>, <month> <day in words>."
      then a one-sentence preview), one `story` segment per story, one `title` segment to close
