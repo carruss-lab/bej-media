@@ -15,5 +15,6 @@
     "#ForeignExchange",
     "#CentralBanks"
   ],
-  "posted": false
+  "posted": true,
+  "postedAt": "2026-12-19T13:04:48.185Z"
 }
