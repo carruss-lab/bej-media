@@ -15,5 +15,6 @@
     "#Currency",
     "#IMF"
   ],
-  "posted": false
+  "posted": true,
+  "postedAt": "2026-12-22T13:05:20.827Z"
 }
