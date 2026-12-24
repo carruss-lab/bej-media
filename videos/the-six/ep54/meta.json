@@ -15,5 +15,6 @@
     "#PublicDebt",
     "#IMF"
   ],
-  "posted": false
+  "posted": true,
+  "postedAt": "2026-12-24T13:04:46.238Z"
 }
